@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-11T08:08:58.815Z",
-  "totalPopularity": 398472,
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-12T08:20:02.368Z",
+  "totalPopularity": 511657,
   "characters": {
     "ailixiya": {
       "name": "爱莉希雅",
       "keyword": "爱莉希雅",
-      "totalPlay": 26258,
-      "count": 61,
+      "totalPlay": 127803,
+      "count": 57,
       "videos": [
         {
-          "title": "孔雀收起了它的羽毛，我也收起了那颗爱你的心",
-          "bvid": "BV11FC6z2EM5",
-          "play": 13246,
-          "pubdate": 1796875200,
-          "pic": "https://i1.hdslb.com/bfs/archive/2d8e5c840061bf24286b16de69daa12fdeb57136.jpg",
-          "duration": "1:1",
+          "title": "根本没有这样的星核喵喵。",
+          "bvid": "BV1ppCtzVEKm",
+          "play": 100004,
+          "pubdate": 1796988224,
+          "pic": "https://i0.hdslb.com/bfs/archive/1ab64f8dc8664c4b72402bd340b7ec80d953e660.jpg",
+          "duration": "1:20",
+          "author": "练习两年半的旅伥"
+        },
+        {
+          "title": "爱莉：我真的只是想抱抱昔涟",
+          "bvid": "BV1edCwzREJx",
+          "play": 8133,
+          "pubdate": 1796983200,
+          "pic": "https://i2.hdslb.com/bfs/archive/81c300e2e3ed16858b769bfb78659d4e2aa6d20a.jpg",
+          "duration": "1:16",
+          "author": "金牌指导员"
+        },
+        {
+          "title": "特别的家庭教师？",
+          "bvid": "BV1rqCozxE1g",
+          "play": 7075,
+          "pubdate": 1797001105,
+          "pic": "https://i2.hdslb.com/bfs/archive/d6fee84bd22e374a6f3dc8a4ab3bc00dc2de4b5e.jpg",
+          "duration": "0:15",
+          "author": "极恶渡渡酱"
+        },
+        {
+          "title": "在那个无人问津的夜晚，曾经那个爱笑的我，已经死了",
+          "bvid": "BV1tfCnzvEfp",
+          "play": 6988,
+          "pubdate": 1796961600,
+          "pic": "https://i1.hdslb.com/bfs/archive/cf95e06aeb98a23939d1e883e08f9df21fb1ade0.jpg",
+          "duration": "1:2",
           "author": "伏特加少女"
         },
         {
-          "title": "【终极昔涟格斗】奥特之星闪光之时！（上）",
-          "bvid": "BV1ypCEzHERB",
-          "play": 3495,
-          "pubdate": 1796914415,
-          "pic": "https://i1.hdslb.com/bfs/archive/bf38a42723310db6762b500fa89be53febf00b01.jpg",
-          "duration": "2:2",
-          "author": "幻像龙牙"
-        },
-        {
-          "title": "爱莉不要回头",
-          "bvid": "BV1jJCJzVEHo",
-          "play": 3450,
-          "pubdate": 1796905767,
-          "pic": "https://i1.hdslb.com/bfs/archive/53891d8fb6932619f5129a8409078b3150822b22.jpg",
-          "duration": "0:15",
-          "author": "千羽呐-v-"
-        },
-        {
-          "title": "AI爱莉希雅×昔涟演唱《超级棒棒糖》",
-          "bvid": "BV13YCJzeE3X",
-          "play": 3075,
-          "pubdate": 1796899604,
-          "pic": "https://i1.hdslb.com/bfs/archive/bff06c43fb4720adc5eb988901ed7fc22ffcb4bd.jpg",
-          "duration": "0:17",
-          "author": "Tiramisu_sk"
-        },
-        {
-          "title": "《崩坏3》爱莉希雅｜第一位律者，用一生证明「律者也可以成为人」",
-          "bvid": "BV1EuCLzvEqF",
-          "play": 2992,
-          "pubdate": 1796882117,
-          "pic": "https://i1.hdslb.com/bfs/archive/99f6dce3cb55d1cf09c689020c81fbd7e9a5fd26.jpg",
-          "duration": "2:40",
-          "author": "爱莉王_Officer"
+          "title": "鸟为什么会飞",
+          "bvid": "BV1bRCEz8Ext",
+          "play": 5603,
+          "pubdate": 1796983200,
+          "pic": "https://i1.hdslb.com/bfs/archive/fe7916aa2bf1d9709d5648c3d196d39fcf328740.jpg",
+          "duration": "0:57",
+          "author": "老块喝琪醋"
         }
       ],
       "history": [
         {
           "title": "《崩坏3》动画短片「因你而在的故事」",
           "bvid": "BV1fY4y1F7GL",
-          "play": 25189827,
+          "play": 25192274,
           "pubdate": 1660276800,
           "pic": "https://i2.hdslb.com/bfs/archive/a87673b961d302042ecd9e73b1b99644a809a109.jpg",
           "duration": "8:26",
@@ -68,7 +68,7 @@
         {
           "title": "「TruE」——《崩坏3》印象曲（演唱者：黄龄）",
           "bvid": "BV1sg411y7cZ",
-          "play": 8783629,
+          "play": 8784858,
           "pubdate": 1660277400,
           "pic": "https://i2.hdslb.com/bfs/archive/d181111f256a9ec1ae59bb8ea2a343cebf1e67d6.jpg",
           "duration": "4:9",
@@ -77,7 +77,7 @@
         {
           "title": "全网寻找这个崩坏3嘉年华上的爱莉希雅！",
           "bvid": "BV1A8411S7mr",
-          "play": 7916764,
+          "play": 7916891,
           "pubdate": 1689677728,
           "pic": "https://i1.hdslb.com/bfs/archive/e5d6ae1813b947b67c2c6326a9954f35c71987c9.jpg",
           "duration": "0:17",
@@ -86,7 +86,7 @@
         {
           "title": "崩坏3「纯真梦歌」线上音乐会",
           "bvid": "BV1ad4y1d7Kk",
-          "play": 7876975,
+          "play": 7877698,
           "pubdate": 1661606401,
           "pic": "https://i0.hdslb.com/bfs/archive/2602c295176028b21107281870be099b0ffc6c64.jpg",
           "duration": "64:18",
@@ -95,7 +95,7 @@
         {
           "title": "【宴宁】Elysia【声优原创曲】",
           "bvid": "BV1dq4y1N7ry",
-          "play": 7669217,
+          "play": 7669695,
           "pubdate": 1631786416,
           "pic": "https://i2.hdslb.com/bfs/archive/1bc3fef52aa2a670b0abcc356f9dcaf8850daca9.jpg",
           "duration": "3:40",
@@ -104,7 +104,7 @@
         {
           "title": "关于爱莉痛车被创的后续",
           "bvid": "BV19N38zDERx",
-          "play": 6764716,
+          "play": 6764943,
           "pubdate": 1751470777,
           "pic": "https://i1.hdslb.com/bfs/archive/ff4f21f254a883e8b17c816233c0601982f2c342.jpg",
           "duration": "1:4",
@@ -113,7 +113,7 @@
         {
           "title": "「致以无瑕之人」——爱莉希雅「真我·人之律者」角色预告",
           "bvid": "BV1DS4y1t7rs",
-          "play": 6560725,
+          "play": 6560839,
           "pubdate": 1659094613,
           "pic": "https://i1.hdslb.com/bfs/archive/6de6889cb4404d95182064c6f5aeebb9669803ca.jpg",
           "duration": "8:2",
@@ -122,7 +122,7 @@
         {
           "title": "一指头戳下去，我人傻了！",
           "bvid": "BV1Kv411N7NW",
-          "play": 5066684,
+          "play": 5066720,
           "pubdate": 1629544650,
           "pic": "https://i2.hdslb.com/bfs/archive/6d86c26d752bb57900ed40127f0170784663c380.jpg",
           "duration": "8:11",
@@ -131,7 +131,7 @@
         {
           "title": "「爱莉希雅」致 爱-A song for beloved【声优原创曲】",
           "bvid": "BV1bB4y1L7qh",
-          "play": 5037834,
+          "play": 5038337,
           "pubdate": 1660645800,
           "pic": "https://i1.hdslb.com/bfs/archive/44730f613e47e4acc6dfd91bb0c6c973d56c15ff.jpg",
           "duration": "4:30",
@@ -140,7 +140,7 @@
         {
           "title": "💗坠入粉色爱河，你选择谁？💗",
           "bvid": "BV17B4y1J7vW",
-          "play": 4943084,
+          "play": 4943289,
           "pubdate": 1663840800,
           "pic": "https://i0.hdslb.com/bfs/archive/49d65d00373eaeb86f5b4d7aa4bd2980a58de302.jpg",
           "duration": "0:46",
@@ -151,60 +151,60 @@
     "xilian": {
       "name": "昔涟",
       "keyword": "昔涟",
-      "totalPlay": 173818,
-      "count": 123,
+      "totalPlay": 115711,
+      "count": 116,
       "videos": [
         {
-          "title": "昔涟正在为你准备午餐",
-          "bvid": "BV1VjCLzfEf1",
-          "play": 86206,
-          "pubdate": 1796875643,
-          "pic": "https://i1.hdslb.com/bfs/archive/9dcff79cedbb6cd2e287bc0e60e2f00822811ad1.jpg",
-          "duration": "0:13",
-          "author": "做一只老鸽子"
+          "title": "脚踏六只船！这下穹可惨了！",
+          "bvid": "BV1DHCoziEVR",
+          "play": 38704,
+          "pubdate": 1796998535,
+          "pic": "https://i0.hdslb.com/bfs/archive/add7f4b4fea4dce01898e1096c3ecde5b59247ce.jpg",
+          "duration": "5:18",
+          "author": "悠哉独自一人"
         },
         {
-          "title": "小昔涟脾气还挺大",
-          "bvid": "BV15WCJz6EE8",
-          "play": 36250,
-          "pubdate": 1796900093,
-          "pic": "https://i0.hdslb.com/bfs/archive/c3ef6418f02d10dd198749620225f7d7ac2d7936.jpg",
-          "duration": "0:16",
-          "author": "做一只老鸽子"
+          "title": "昔涟：孩子们，你们真的帮人家问了吗",
+          "bvid": "BV1FUC4zqE4J",
+          "play": 23013,
+          "pubdate": 1796990686,
+          "pic": "https://i2.hdslb.com/bfs/archive/51d2e4ff9ae33e4b6b68b858d6637a47b5e2294e.jpg",
+          "duration": "4:21",
+          "author": "T0级紫色扑棱蛾子lover"
         },
         {
-          "title": "昔涟：还有这好事(*´・ｖ・)",
-          "bvid": "BV1RoCLzhEYH",
-          "play": 26425,
-          "pubdate": 1796874119,
-          "pic": "https://i1.hdslb.com/bfs/archive/706309ca1d25985f1f302d05d6ebfe0c63c5fa74.jpg",
-          "duration": "0:31",
-          "author": "一叶浮梦-"
+          "title": "昔涟❤️当风堇将失忆的小穹交给鸭抑许久的昔涟照顾…💕 昔涟美图精选【崩坏：星穹铁道】每日美图分享 第一千五百二十八期",
+          "bvid": "BV1DVCnzKEtn",
+          "play": 21388,
+          "pubdate": 1796924537,
+          "pic": "https://i0.hdslb.com/bfs/archive/03b0f1f1ace6b063d998a15fe398567bc9e33b49.jpg",
+          "duration": "1:51",
+          "author": "堕天圣黑猫Ruri"
         },
         {
-          "title": "旭旭宝宝PK场慈善pk碰见昔涟风法连赢5局赚5000块选择继续 被宝哥一抓没我叫你贪哈哈",
-          "bvid": "BV1CxCEzJEz2",
-          "play": 13598,
-          "pubdate": 1796914741,
-          "pic": "https://i0.hdslb.com/bfs/archive/2e11b19694a46f5a45f08e49222bd6cbcaa2f7df.jpg",
-          "duration": "10:34",
-          "author": "-时间孤影-"
+          "title": "昔涟",
+          "bvid": "BV12hCszgEiH",
+          "play": 20747,
+          "pubdate": 1796951209,
+          "pic": "https://i1.hdslb.com/bfs/archive/dc859ba19b45ddb123f576fcceca0f98ffd55956.jpg",
+          "duration": "0:8",
+          "author": "薛定谔的大鸭鸭"
         },
         {
-          "title": "【崩铁双12销量观察】离谱！昔涟三大件一夜狂销300万元拿下本期销冠！白厄1比7手办大卖4300个，砂金50元桌垫受热捧，跨界实用谷大受好评，星铁这次选对方向了",
-          "bvid": "BV1VpC7zYEaK",
-          "play": 11339,
-          "pubdate": 1796888965,
-          "pic": "https://i1.hdslb.com/bfs/archive/77e43025d9087021eabb7823f0d8113f0cdf63c1.jpg",
-          "duration": "6:50",
-          "author": "猪儿姐的杂货铺"
+          "title": "你是SCP基金会里的普通特工，你在执行机密任务时你发现当对这个人进行记忆删除时，她却一直保留记忆，你打算想O5议会提议更高级的记忆删除",
+          "bvid": "BV1XBCWz2E1x",
+          "play": 11859,
+          "pubdate": 1796956935,
+          "pic": "https://i2.hdslb.com/bfs/archive/1ce9a6a7962f363f86044f48d4642ff61aeea362.jpg",
+          "duration": "1:1",
+          "author": "绛魔想降魔"
         }
       ],
       "history": [
         {
           "title": "《崩坏：星穹铁道》动画短片：「你好，世界」",
           "bvid": "BV14G1kB5Evp",
-          "play": 13113202,
+          "play": 13119492,
           "pubdate": 1762315200,
           "pic": "https://i1.hdslb.com/bfs/archive/e6e2b49a90eb13c71252d83889b70d22670f42fe.jpg",
           "duration": "16:58",
@@ -213,7 +213,7 @@
         {
           "title": "《崩坏：星穹铁道》昔涟角色PV——「再度和你」",
           "bvid": "BV1yZ1MB1Eej",
-          "play": 11783938,
+          "play": 11788410,
           "pubdate": 1762056000,
           "pic": "https://i1.hdslb.com/bfs/archive/1d16055b7a39010990688cc2eed6cd546899f279.jpg",
           "duration": "14:14",
@@ -222,7 +222,7 @@
         {
           "title": "这都能还原！！？【MC昔涟篇】",
           "bvid": "BV11h1zBeEFV",
-          "play": 9724849,
+          "play": 9725008,
           "pubdate": 1762228800,
           "pic": "https://i1.hdslb.com/bfs/archive/becb3adb3dc5b6c5c71df291a135b2ddb8e20cb7.jpg",
           "duration": "2:52",
@@ -231,7 +231,7 @@
         {
           "title": "最尊重黄金裔的一集",
           "bvid": "BV1gTScB3EHD",
-          "play": 6184685,
+          "play": 6187302,
           "pubdate": 1764412294,
           "pic": "https://i2.hdslb.com/bfs/archive/93fa3a4662b1302b26433dd5fbd4f6ad8336153c.jpg",
           "duration": "2:22",
@@ -240,7 +240,7 @@
         {
           "title": "《崩坏：星穹铁道》音乐MV——「昔涟」",
           "bvid": "BV1XG2FBTEHK",
-          "play": 5867642,
+          "play": 5870606,
           "pubdate": 1762488000,
           "pic": "https://i0.hdslb.com/bfs/archive/193ba434a45c0d90520e1b138bad924370db0ab8.jpg",
           "duration": "3:31",
@@ -249,7 +249,7 @@
         {
           "title": "学了三天特效做出来的昔涟技能动画",
           "bvid": "BV12UdVBpEtg",
-          "play": 5357137,
+          "play": 5358348,
           "pubdate": 1776429173,
           "pic": "https://i0.hdslb.com/bfs/archive/858f1c28ccc715e359f07d08528f509ef48480d2.jpg",
           "duration": "13:46",
@@ -258,7 +258,7 @@
         {
           "title": "只属于高维生物的拼图 被我发明了",
           "bvid": "BV16HZjBxE1u",
-          "play": 5062801,
+          "play": 5062817,
           "pubdate": 1771048700,
           "pic": "https://i0.hdslb.com/bfs/archive/4d1e55d030ae7ec26ea472717923f65d5120d71f.jpg",
           "duration": "0:28",
@@ -267,7 +267,7 @@
         {
           "title": "初中生第一次cos昔涟过平安夜",
           "bvid": "BV1UMB7BsEGb",
-          "play": 4833712,
+          "play": 4851233,
           "pubdate": 1766573350,
           "pic": "https://i2.hdslb.com/bfs/archive/1d10117d8c225b283dfe9b7e4f18771119b03115.jpg",
           "duration": "0:9",
@@ -276,7 +276,7 @@
         {
           "title": "《崩坏：星穹铁道》黄金史诗PV：「再见，昔涟」",
           "bvid": "BV1yXyaBGEVR",
-          "play": 4606930,
+          "play": 4608295,
           "pubdate": 1761883200,
           "pic": "https://i1.hdslb.com/bfs/archive/06e1542f040a54720e8d7361133eb99385c1c580.jpg",
           "duration": "11:38",
@@ -285,7 +285,7 @@
         {
           "title": "“存了十六年才敢发出来”",
           "bvid": "BV1ih4uzTEqQ",
-          "play": 4561791,
+          "play": 4561945,
           "pubdate": 1760258388,
           "pic": "https://i0.hdslb.com/bfs/archive/dac4cf99696954c293e1dca20f73ccf08956e0bf.jpg",
           "duration": "3:24",
@@ -296,60 +296,60 @@
     "leimiaier": {
       "name": "蕾米埃尔",
       "keyword": "蕾米埃尔",
-      "totalPlay": 198396,
-      "count": 115,
+      "totalPlay": 268143,
+      "count": 96,
       "videos": [
         {
-          "title": "虚狩VS大光，这下大光可惨了 | 居然真的有这种邦布!?",
-          "bvid": "BV19FCjzbEUf",
-          "play": 67127,
-          "pubdate": 1796896800,
-          "pic": "https://i2.hdslb.com/bfs/archive/730c967a675c5ec72979f74bc9ce62f601d3efbc.jpg",
-          "duration": "1:5",
-          "author": "白泉颐今天更新了没"
-        },
-        {
-          "title": "妄想结使VS肥嘟嘟天使",
-          "bvid": "BV1DKCjzsEgN",
-          "play": 41618,
-          "pubdate": 1796867363,
-          "pic": "https://i1.hdslb.com/bfs/archive/d3248db2fdc4a40b93b759f5512ecdaa4b16e0aa.jpg",
-          "duration": "0:18",
-          "author": "肉乎乎の布洛妮娅"
-        },
-        {
-          "title": "我变成蕾米埃尔的胖次后她开心坏了（蕾米埃尔篇/中）第5版",
-          "bvid": "BV12vCLz2ELh",
-          "play": 32855,
-          "pubdate": 1796877229,
-          "pic": "https://i2.hdslb.com/bfs/archive/fd9a3f61bb83a71bd78d0225e3c76dfe9e9c213a.jpg",
-          "duration": "5:16",
-          "author": "番茄炒内鬼"
-        },
-        {
-          "title": "绝区零逆天聊天记录（165）-林德薇恩：    3",
-          "bvid": "BV1PAC6z1Eae",
-          "play": 29524,
-          "pubdate": 1796874300,
-          "pic": "https://i2.hdslb.com/bfs/archive/fa9eb401f99bf651db62490f4133229dbcc65078.jpg",
-          "duration": "3:36",
-          "author": "两百合田玉"
-        },
-        {
-          "title": "选哲哥和铃妹的都爽了！蕾米表示终于被我得逞，四排简直太爽了！",
-          "bvid": "BV1gbC7zbELe",
-          "play": 27272,
-          "pubdate": 1796887608,
-          "pic": "https://i1.hdslb.com/bfs/archive/540727134a1de13231f3fd12e88a1b679bd18e13.jpg",
-          "duration": "1:29",
+          "title": "原来都知道蕾米埃尔喜欢哲哥！一见到哲就变成智商为零的恋爱脑！",
+          "bvid": "BV1bQCtzWErm",
+          "play": 117164,
+          "pubdate": 1796983247,
+          "pic": "https://i2.hdslb.com/bfs/archive/7059debbb711c390e4199054b00f40e010119895.jpg",
+          "duration": "1:9",
           "author": "你的倪端端"
+        },
+        {
+          "title": "喂！这里为什么会有肥米埃尔这种生物啊！",
+          "bvid": "BV15zCtzaESs",
+          "play": 43260,
+          "pubdate": 1796981091,
+          "pic": "https://i1.hdslb.com/bfs/archive/62593d2f8a36073f0d3e8beb2887c640f338d3d2.jpg",
+          "duration": "0:31",
+          "author": "铃鹿SANG"
+        },
+        {
+          "title": "三个挽昼每天晚上都要抢麦克风",
+          "bvid": "BV1fNCoz7E4s",
+          "play": 41053,
+          "pubdate": 1797001234,
+          "pic": "https://i1.hdslb.com/bfs/archive/33bbe7ed488b31cb2efba989a73b7735d34f7a44.jpg",
+          "duration": "0:30",
+          "author": "流光令使30七"
+        },
+        {
+          "title": "【0起洞】法厄同去空洞另一边的新世界会带哪些人？",
+          "bvid": "BV1JaCtzTEN3",
+          "play": 34261,
+          "pubdate": 1796987587,
+          "pic": "https://i2.hdslb.com/bfs/archive/607dd7bd76a31803167c49b06070ca11f6136395.jpg",
+          "duration": "0:40",
+          "author": "雷肾"
+        },
+        {
+          "title": "知更鸟的异乡人的身份暴露了",
+          "bvid": "BV11hCoz8Evk",
+          "play": 32405,
+          "pubdate": 1796998065,
+          "pic": "https://i0.hdslb.com/bfs/archive/ff41a93a166b65e2edd57f3bbd34fed94614b86a.jpg",
+          "duration": "1:18",
+          "author": "流光令使30七"
         }
       ],
       "history": [
         {
           "title": "《绝区零》先导演示丨蕾米埃尔",
           "bvid": "BV1wULQ64EB9",
-          "play": 5359995,
+          "play": 5362652,
           "pubdate": 1781920800,
           "pic": "https://i0.hdslb.com/bfs/archive/4373a99ec734fa760ccab2161d38ef6294815f24.jpg",
           "duration": "1:31",
@@ -358,7 +358,7 @@
         {
           "title": "《绝区零》蕾米埃尔EP | Two to Tango 交缠舞步",
           "bvid": "BV1jhgf6pEJw",
-          "play": 5314326,
+          "play": 5321049,
           "pubdate": 1785124800,
           "pic": "https://i1.hdslb.com/bfs/archive/aca4ee6607e39b696138167cd70bf73932cf39fd.jpg",
           "duration": "16:40",
@@ -367,7 +367,7 @@
         {
           "title": "《绝区零》蕾米埃尔角色展示 | 恰如往昔",
           "bvid": "BV11Aga6oENR",
-          "play": 4425577,
+          "play": 4428184,
           "pubdate": 1784865600,
           "pic": "https://i0.hdslb.com/bfs/archive/36a3d4b0b4c3e4dac71910441e3de64565f81c5b.jpg",
           "duration": "21:0",
@@ -376,7 +376,7 @@
         {
           "title": "【蕾米埃尔】：入木三分，原来是字面意思？",
           "bvid": "BV1bLth6rE1T",
-          "play": 4371708,
+          "play": 4373652,
           "pubdate": 1788169737,
           "pic": "https://i0.hdslb.com/bfs/archive/259c520165891305d3b49140ec2a3911d756a1f2.jpg",
           "duration": "114:51",
@@ -385,25 +385,16 @@
         {
           "title": "《绝区零》蕾米埃尔动画短片 | 静默之日",
           "bvid": "BV1fk3E61Eu5",
-          "play": 3722731,
+          "play": 3724351,
           "pubdate": 1785060000,
           "pic": "https://i2.hdslb.com/bfs/archive/f5abb9a175f82b0491ae84157eb3851dfcd0bee9.jpg",
           "duration": "24:47",
           "author": "绝区零"
         },
         {
-          "title": "我逮住蕾米埃尔了！",
-          "bvid": "BV1d23r6GEqQ",
-          "play": 2999390,
-          "pubdate": 1785296320,
-          "pic": "https://i1.hdslb.com/bfs/archive/a3cc0c236e5bb5480898f64164b745fdff80bb34.jpg",
-          "duration": "4:53",
-          "author": "鼎芸"
-        },
-        {
           "title": "绝区零剧情合集第二季4K（合集收录绝区零主线2.0至2.8版本，新版本请到）",
           "bvid": "BV1NPTKz8EQe",
-          "play": 2892788,
+          "play": 2895023,
           "pubdate": 1749180023,
           "pic": "https://i2.hdslb.com/bfs/archive/1edf2d5153897f21af49d58dc32a1f937de89883.jpg",
           "duration": "4210:56",
@@ -412,7 +403,7 @@
         {
           "title": "当你以为自己稳稳拿下时",
           "bvid": "BV1Nvuk6QE1c",
-          "play": 2772197,
+          "play": 2774997,
           "pubdate": 1786494600,
           "pic": "https://i0.hdslb.com/bfs/archive/7ad3f397a0e3163439348866ce55b22d7d9d92bd.jpg",
           "duration": "0:32",
@@ -421,7 +412,7 @@
         {
           "title": "Tiny Giant (Remix) | Zenless Zone Zero",
           "bvid": "BV1Ep3M6SEiC",
-          "play": 2392873,
+          "play": 2395855,
           "pubdate": 1784991600,
           "pic": "https://i2.hdslb.com/bfs/archive/6f29b69b24c369a324b7564c11a91dd4b04c2ee3.jpg",
           "duration": "2:56",
@@ -430,11 +421,20 @@
         {
           "title": "真戴2.6米大翅膀跳30分钟啊‼️",
           "bvid": "BV1qr3t6uE4L",
-          "play": 2376336,
+          "play": 2378214,
           "pubdate": 1785470700,
           "pic": "https://i0.hdslb.com/bfs/archive/a31132446f67ad267e2d5589843adf755f6be5b4.jpg",
           "duration": "31:23",
           "author": "矮乐多Aliga"
+        },
+        {
+          "title": "你 到 底 有 几 个 妈 妈？！",
+          "bvid": "BV1cWCNz5EdF",
+          "play": 2278708,
+          "pubdate": 1796526000,
+          "pic": "https://i2.hdslb.com/bfs/archive/f7b16911d120db6679adcaa076b5acbb5cc22fed.jpg",
+          "duration": "2:30",
+          "author": "Syoyo-"
         }
       ]
     }
