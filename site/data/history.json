@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-17",
+    "totalPopularity": 278795,
+    "ailixiya": 17090,
+    "xilian": 167650,
+    "leimiaier": 94055
+  },
+  {
     "date": "2026-12-16",
     "totalPopularity": 310353,
     "ailixiya": 68846,
@@ -621,12 +628,5 @@
     "ailixiya": 30841,
     "xilian": 80301,
     "leimiaier": 42502
-  },
-  {
-    "date": "2026-09-17",
-    "totalPopularity": 279401,
-    "ailixiya": 32767,
-    "xilian": 94110,
-    "leimiaier": 152524
   }
 ]
